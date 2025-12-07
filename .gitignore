@@ -1,0 +1,55 @@
+# Arduino/ESP32 Project Gitignore
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.code-workspace
+
+# Build outputs
+build/
+*.hex
+*.elf
+*.bin
+*.map
+
+# Arduino specific
+*.preprocessed.cpp
+*.d
+*.o
+*.a
+*.lst
+*.su
+*.idb
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Libraries (if using git submodules, comment this out)
+# libraries/
+
+# Hardware specific
+fuses.txt
+*.fuses

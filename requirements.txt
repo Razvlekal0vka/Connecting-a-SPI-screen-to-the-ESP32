@@ -1,0 +1,17 @@
+# Arduino Library Requirements / Требования к библиотекам Arduino
+# For Arduino IDE, install these libraries via Library Manager
+# Для Arduino IDE, установите эти библиотеки через Менеджер библиотек
+
+# Adafruit GFX Library
+# Version: Latest / Версия: Последняя
+# https://github.com/adafruit/Adafruit-GFX-Library
+
+# Adafruit ST7735 and ST7789 Library
+# Version: Latest / Версия: Последняя
+# https://github.com/adafruit/Adafruit-ST7735-and-ST7789-Library
+
+# ESP32 Board Support Package
+# Install via: File → Preferences → Additional Board Manager URLs
+# Добавьте: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+# Then: Tools → Board → Boards Manager → Search "ESP32" → Install
+# Затем: Инструменты → Плата → Менеджер плат → Поиск "ESP32" → Установить
